@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.28;
+pragma solidity 0.8.30;
 
 /// @dev Pool callback stubs. Router can inherit or compose these later.
 abstract contract SwapCallbacks {

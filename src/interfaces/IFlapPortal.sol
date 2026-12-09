@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.28;
+pragma solidity 0.8.30;
 
 /// @dev Placeholder for Flap Portal. Fill real signatures when integrating.
 interface IFlapPortal {
