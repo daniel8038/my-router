@@ -1,0 +1,12 @@
+{
+  "solidity.compileUsingRemoteVersion": "v0.8.30+commit.73712a01",
+  "solidity.defaultCompiler": "remote",
+  "solidity.enableLocalNodeCompiler": false,
+  "solidity.packageDefaultDependenciesContractsDirectory": "src",
+  "solidity.packageDefaultDependenciesDirectory": "lib",
+  "solidity.remappings": [
+    "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+    "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+    "forge-std/=lib/forge-std/src/"
+  ]
+}
